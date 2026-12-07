@@ -29,16 +29,16 @@ Last packaged on 2026-08-31.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| feat_0000 | integer |  | RDKit fingerprint feature 0 with 2048 bits and path length of 1-7 |
-| feat_0001 | integer |  | RDKit fingerprint feature 1 with 2048 bits and path length of 1-7 |
-| feat_0002 | integer |  | RDKit fingerprint feature 2 with 2048 bits and path length of 1-7 |
-| feat_0003 | integer |  | RDKit fingerprint feature 3 with 2048 bits and path length of 1-7 |
-| feat_0004 | integer |  | RDKit fingerprint feature 4 with 2048 bits and path length of 1-7 |
-| feat_0005 | integer |  | RDKit fingerprint feature 5 with 2048 bits and path length of 1-7 |
-| feat_0006 | integer |  | RDKit fingerprint feature 6 with 2048 bits and path length of 1-7 |
-| feat_0007 | integer |  | RDKit fingerprint feature 7 with 2048 bits and path length of 1-7 |
-| feat_0008 | integer |  | RDKit fingerprint feature 8 with 2048 bits and path length of 1-7 |
-| feat_0009 | integer |  | RDKit fingerprint feature 9 with 2048 bits and path length of 1-7 |
+| feat_0000 | integer | high | RDKit fingerprint feature 0 with 2048 bits and path length of 1-7 |
+| feat_0001 | integer | high | RDKit fingerprint feature 1 with 2048 bits and path length of 1-7 |
+| feat_0002 | integer | high | RDKit fingerprint feature 2 with 2048 bits and path length of 1-7 |
+| feat_0003 | integer | high | RDKit fingerprint feature 3 with 2048 bits and path length of 1-7 |
+| feat_0004 | integer | high | RDKit fingerprint feature 4 with 2048 bits and path length of 1-7 |
+| feat_0005 | integer | high | RDKit fingerprint feature 5 with 2048 bits and path length of 1-7 |
+| feat_0006 | integer | high | RDKit fingerprint feature 6 with 2048 bits and path length of 1-7 |
+| feat_0007 | integer | high | RDKit fingerprint feature 7 with 2048 bits and path length of 1-7 |
+| feat_0008 | integer | high | RDKit fingerprint feature 8 with 2048 bits and path length of 1-7 |
+| feat_0009 | integer | high | RDKit fingerprint feature 9 with 2048 bits and path length of 1-7 |
 
 _10 of 2048 columns are shown_
 ### Source and Deployment

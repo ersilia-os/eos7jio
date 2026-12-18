@@ -39,14 +39,14 @@
     "Contributor": "miquelduranfrigola",
     "Incorporation Date": "2021-09-17",
     "Last Packaging Date": "2026-08-31",
-    "Release": "v2.0.3",
+    "Release": "v1.0.0",
     "S3": "https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos7jio.zip",
     "DockerHub": "https://hub.docker.com/r/ersiliaos/eos7jio",
     "Docker Architecture": [
         "AMD64",
         "ARM64"
     ],
-    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos7jio_v2.sif",
+    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos7jio_v1.sif",
     "Model Size": 1.0,
     "Environment Size": 444.0,
     "Image Size": 505.15,
